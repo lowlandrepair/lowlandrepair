@@ -50,6 +50,14 @@ const dalmat = {
 
 ## ✨ Featured work
 
+### CityCare Offline Lab
+
+Report a streetlight outage while offline, refresh to see it stay on your device, then reconnect and watch it reach the city inbox.
+
+[**Try the live demo →**](https://lowlandrepair.github.io/citycare-offline-lab/) · [View source](https://github.com/lowlandrepair/citycare-offline-lab)
+
+[![CityCare Offline Lab showing a queued report next to the city map](https://raw.githubusercontent.com/lowlandrepair/citycare-offline-lab/main/assets/preview.png)](https://lowlandrepair.github.io/citycare-offline-lab/)
+
 <table>
   <tr>
     <td width="50%" valign="top">
